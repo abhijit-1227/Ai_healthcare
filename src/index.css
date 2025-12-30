@@ -1,0 +1,113 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+background: linear-gradient(135deg, #2e7dff, #00c6ff);
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+
+.chat-container {
+width: 420px;
+max-width: 95%;
+background: white;
+border-radius: 20px;
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+padding: 20px;
+}
+.header {
+text-align: center;
+margin-bottom: 15px;
+}
+
+
+.messages-box {
+height: 430px;
+overflow-y: auto;
+border-radius: 10px;
+padding: 10px;
+background: #f2f6ff;
+}
+.message {
+margin: 10px 0;
+padding: 10px 14px;
+border-radius: 15px;
+max-width: 85%;
+line-height: 1.4;
+}
+
+
+.user {
+background: #2e7dff;
+color: white;
+margin-left: auto;
+}
+
+
+.bot {
+background: white;
+border: 1px solid #cfd9ff;
+}
+.input-area {
+display: flex;
+margin-top: 10px;
+gap: 8px;
+}
+
+
+input {
+flex: 1;
+padding: 12px;
+border-radius: 10px;
+border: 1px solid #b3c7ff;
+outline: none;
+}
+
+
+button {
+padding: 10px 14px;
+border-radius: 10px;
+border: none;
+background: #2e7dff;
+color: white;
+cursor: pointer;
+}
+button:hover {
+opacity: .85;
+}
+
+
+/* 🎯 Responsive Mobile Design */
+@media (max-width: 600px) {
+body {
+padding: 10px;
+}
+
+
+.chat-container {
+width: 100%;
+padding: 14px;
+border-radius: 16px;
+}
+
+
+.messages-box {
+height: 65vh;
+}
+
+
+.input-area {
+flex-direction: column;
+}
+button {
+width: 100%;
+}
+}
